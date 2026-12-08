@@ -1,30 +1,37 @@
+<p align="center"><img src="app-512.png" width="140" alt="Treehouse Arcade icon"></p>
+
 # Treehouse Arcade
 
-Last updated: 2026-11-11 · See CHANGELOG.md for what changed and when.
+A small collection of simple, cheerful games for kids, made for playing on an iPad. No ads, no accounts, and no internet needed after the first visit.
 
-An offline games app for the kids' iPad. One icon on the home screen opens a hub of games. Once it has been opened online once, it works with no internet.
+**[Play Treehouse Arcade](https://bobatbeach.github.io/Treehouse-arcade/)**
 
-## What's inside
+## Games
 
-```
-index.html              the hub (game tiles)
-games.js                the list of games + version number   <- edit when adding a game
-sw.js                   offline saving (service worker)
-manifest.webmanifest    app name and icons for "Add to Home Screen"
-icons/                  app icon (treehouse)
-shared/fonts.css        fonts, stored locally so they work offline
-shared/fonts/
-games/snack-snakes/     index.html (game), look.js (snake drawing + decorations), icon.png
-tools/make-icons.js     redraws the PNG icons:  node tools/make-icons.js  (needs Playwright)
-```
+<img src="snack-snakes-icon.png" width="120" align="left" alt="Snack Snakes icon">
 
-## Putting it on the iPad
+**Snack Snakes**: steer your snake with one finger, gobble snacks, nibble other snakes' tails and grow as big as you can. Rounds last 30 seconds or a minute, and at the end you face the biggest snake of the round in a head-to-head showdown. Coins from each round buy upgrades and dress-up items: hearts, glitter, scales, a tiara, a unicorn horn, dragon horns, kitty ears, a tail bow and more.
 
-The app has to be served from an https web address once so the iPad can save it. Free option: GitHub Pages.
+<br clear="left">
 
-1. Make a GitHub repository (e.g. `treehouse-arcade`), upload everything in this folder, then Settings > Pages > Deploy from branch `main` / root.
-2. On the iPad, open the Pages address in **Safari** (e.g. `https://yourname.github.io/treehouse-arcade/`).
-3. Tap Share > **Add to Home Screen**. Name it, tap Add.
-4. Open it once from the new icon while online, so it can save everything. After that it works offline.
+More games are on the way.
 
-Progress (coins, outfits, wins) is saved on that iPad inside the app. Apps added to the Home Screen keep their data; deleting the icon erases it.
+## Put it on an iPad or iPhone
+
+1. Open the **Play** link above in **Safari**.
+2. Tap **Share**, then **Add to Home Screen**.
+3. Open it once from the new icon while connected to Wi-Fi. After that it works offline, even in Airplane Mode.
+
+It also runs in Chrome, Edge, Firefox and Safari on tablets, phones and computers.
+
+## Privacy
+
+Nothing is collected or sent anywhere. Coins, outfits and progress are saved only on the device that plays. Removing the app from the Home Screen erases them.
+
+## What's new
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+## Credits
+
+Made by bobatbeach. Fonts: [Baloo 2](https://fonts.google.com/specimen/Baloo+2) and [Nunito](https://fonts.google.com/specimen/Nunito), both under the SIL Open Font License. See [LICENSE](LICENSE) for the terms of use.
